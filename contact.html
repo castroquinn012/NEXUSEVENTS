@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Nexus Events - Contact</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="main-page">
+
+<div class="navbar">
+    <div class="logo">Nexus Events</div>
+
+    <ul class="nav-links">
+        <li><a href="main.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="tickets.html">Tickets</a></li>
+        <li><a href="venue.html">Venue</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="index.html">Login</a></li>
+    </ul>
+
+    <button class="guestlist-btn" onclick="showGuestlist()">Guestlist</button>
+</div>
+
+<section class="contact-page">
+    <div class="page-title-box pink">
+        <h1>Contact Us</h1>
+        <p>Need help with tickets, venue access, guestlist, or event updates? Reach out to the Nexus team.</p>
+    </div>
+
+    <div class="contact-layout">
+
+        <div class="contact-info-card cyan">
+            <h3>Get in Touch</h3>
+            <p><strong>Email:</strong> support@nexusevents.com</p>
+            <p><strong>Phone:</strong> +63 912 345 6789</p>
+            <p><strong>Office:</strong> 45 Neon Street, Event District</p>
+            <p><strong>Hours:</strong> Monday - Saturday, 10:00 AM - 7:00 PM</p>
+
+            <img src="images/contact-visual.jpg" alt="Contact Visual">
+        </div>
+
+        <div class="contact-form-card yellow">
+            <h3>Send a Message</h3>
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your full name">
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email">
+
+            <label>Message</label>
+            <textarea placeholder="Write your message here"></textarea>
+
+            <button class="btn full-btn" onclick="sendMessage()">Send Message</button>
+
+            <div id="contactMessage" class="contact-message"></div>
+        </div>
+
+    </div>
+</section>
+
+<div id="guestlistBox" class="guestlist-box">
+    <h3>Guestlist Info</h3>
+    <p>You are not currently on the guestlist.</p>
+    <p>Purchase tickets or contact support for access.</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

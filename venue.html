@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Nexus Events - Venue & Entry</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="main-page">
+
+<div class="navbar">
+    <div class="logo">Nexus Events</div>
+
+    <ul class="nav-links">
+        <li><a href="main.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="tickets.html">Tickets</a></li>
+        <li><a href="venue.html">Venue</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="index.html">Login</a></li>
+    </ul>
+
+    <button class="guestlist-btn" onclick="showGuestlist()">Guestlist</button>
+</div>
+
+<section class="venue-page">
+    <div class="page-title-box cyan">
+        <h1>Venue & Entry Pass</h1>
+        <p><strong>Selected Event:</strong> <span id="venueEventTitle">No event selected</span></p>
+        <p><strong>Selected Ticket:</strong> <span id="venueTicketTitle">No ticket selected</span></p>
+    </div>
+
+    <div class="venue-layout">
+
+        <div class="venue-map-card yellow">
+            <h3>Venue Layout</h3>
+            <img src="images/venue-map.png" alt="Venue Map">
+            <p>Main stage, lounge, merch zone, and check-in gate are all marked on the venue map.</p>
+        </div>
+
+        <div class="attendee-card pink">
+            <h3>Enter Attendee Info</h3>
+
+            <label>Full Name</label>
+            <input type="text" id="attendeeName" placeholder="Enter your full name">
+
+            <label>Email Address</label>
+            <input type="email" id="attendeeEmail" placeholder="Enter your email">
+
+            <label>Phone Number</label>
+            <input type="text" id="attendeePhone" placeholder="Enter your phone number">
+
+            <button class="btn full-btn" onclick="generateQRPass()">Get QR Code</button>
+        </div>
+
+    </div>
+
+    <div id="qrPassBox" class="qr-pass-box">
+        <h2>Your Event Pass</h2>
+        <img src="images/qr.png" alt="QR Code" class="qr-image">
+        <p id="qrPassMessage">Your QR code will appear after completing your attendee details.</p>
+    </div>
+</section>
+
+<div id="guestlistBox" class="guestlist-box">
+    <h3>Guestlist Info</h3>
+    <p>You are not currently on the guestlist.</p>
+    <p>Purchase tickets or contact support for access.</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

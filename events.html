@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Nexus Events - Events</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="main-page">
+
+<div class="navbar">
+    <div class="logo">Nexus Events</div>
+
+    <ul class="nav-links">
+        <li><a href="main.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="tickets.html">Tickets</a></li>
+        <li><a href="venue.html">Venue</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="index.html">Login</a></li>
+    </ul>
+
+    <button class="guestlist-btn" onclick="showGuestlist()">Guestlist</button>
+</div>
+
+<section class="events-page">
+    <div class="page-title-box cyan">
+        <h1>Choose Your Event</h1>
+        <p>Pick the experience that matches your vibe and continue to ticket selection.</p>
+    </div>
+
+    <div class="event-grid">
+
+        <div class="event-card pink">
+            <img src="images/event1.jpg">
+            <div class="tag-row">
+                <span>Nightlife</span>
+                <span>Live Music</span>
+            </div>
+            <h3>Neon Pulse Festival</h3>
+            <p>A high-energy live music event with pop-up food stalls and immersive lights.</p>
+            <button class="btn" onclick="selectEvent('Neon Pulse Festival')">Select Event</button>
+        </div>
+
+        <div class="event-card yellow">
+            <img src="images/event2.jpg">
+            <div class="tag-row">
+                <span>Late-night DJ</span>
+                <span>Party</span>
+            </div>
+            <h3>Midnight Motion</h3>
+            <p>Late-night DJ sets, visual art walls, and interactive crowd zones.</p>
+            <button class="btn" onclick="selectEvent('Midnight Motion')">Select Event</button>
+        </div>
+
+        <div class="event-card cyan">
+            <img src="images/event3.jpg">
+            <div class="tag-row">
+                <span>Live Music</span>
+                <span>Creative</span>
+            </div>
+            <h3>Urban Echo Live</h3>
+            <p>An urban culture night filled with music, style, and creative performances.</p>
+            <button class="btn" onclick="selectEvent('Urban Echo Live')">Select Event</button>
+        </div>
+
+    </div>
+</section>
+
+<div id="guestlistBox" class="guestlist-box">
+    <h3>Guestlist Info</h3>
+    <p>You are not currently on the guestlist.</p>
+    <p>Purchase tickets or contact support for access.</p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

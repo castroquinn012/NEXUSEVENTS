@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Nexus Events - Tickets</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="main-page">
+
+<div class="navbar">
+    <div class="logo">Nexus Events</div>
+
+    <ul class="nav-links">
+        <li><a href="main.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="tickets.html">Tickets</a></li>
+        <li><a href="venue.html">Venue</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="index.html">Login</a></li>
+    </ul>
+
+    <button class="guestlist-btn" onclick="showGuestlist()">Guestlist</button>
+</div>
+
+<section class="tickets-page">
+    <div class="page-title-box yellow">
+        <h1>Choose Ticket Tier</h1>
+        <p>Selected Event: <strong id="eventTitle">No event selected</strong></p>
+    </div>
+
+    <div class="ticket-grid">
+
+        <div class="ticket-card pink">
+            <img src="images/ticket-icon.png">
+            <h3>General Pass</h3>
+            <p>Access to the full event grounds and general standing area.</p>
+            <h4>₱499</h4>
+            <button class="btn" onclick="chooseTicket('General Pass')">Choose</button>
+        </div>
+
+        <div class="ticket-card cyan">
+            <img src="images/ticket-icon.png">
+            <h3>VIP Pass</h3>
+            <p>Includes lounge access, priority lane, and premium viewing zone.</p>
+            <h4>₱999</h4>
+            <button class="btn" onclick="chooseTicket('VIP Pass')">Choose</button>
+        </div>
+
+        <div class="ticket-card yellow">
+            <img src="images/ticket-icon.png">
+            <h3>Backstage Pass</h3>
+            <p>Exclusive backstage access, merchandise pack, and meet zone entry.</p>
+            <h4>₱1499</h4>
+            <button class="btn" onclick="chooseTicket('Backstage Pass')">Choose</button>
+        </div>
+
+    </div>
+</section>
+
+<div id="guestlistBox" class="guestlist-box">
+    <h3>Guestlist Info</h3>
+    <p>You are not currently on the guestlist.</p>
+    <p>Purchase tickets or contact support for access.</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
